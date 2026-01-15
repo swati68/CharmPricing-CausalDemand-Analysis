@@ -17,9 +17,7 @@ Using a **Bayesian Negative Binomial regression** and explicit **causal modeling
 
 Causal estimand:
 
-\[
-\Delta = \mathbb{E}[Q \mid I=1, P] - \mathbb{E}[Q \mid I=0, P]
-\]
+Δ = 𝔼[ Q | I = 1, P ] − 𝔼[ Q | I = 0, P ]
 
 ---
 
@@ -60,10 +58,8 @@ Controlling for popularity is essential to isolate the causal effect of charm pr
 
 ### Model Specification
 
-\[
-Q_i \sim \text{NegBin}(\mu_i, \phi), \quad
-\log \mu_i = \alpha + \beta_I I_i + \beta_P P_i
-\]
+Qᵢ ~ NegBin(μᵢ, φ)  
+log(μᵢ) = α + βᴵ·Iᵢ + βᴾ·Pᵢ
 
 ### Priors
 - Intercept and coefficients: weakly informative normal priors
