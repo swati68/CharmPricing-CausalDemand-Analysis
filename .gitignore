@@ -1,0 +1,17 @@
+# Ignore everything by default
+*
+
+# Allow only these files
+!*.ipynb
+!*.zip
+!.gitignore
+
+# (Optional safety ignores — won’t matter due to "*" above, but fine to keep)
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.mov
